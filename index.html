@@ -1,0 +1,84 @@
+<!DOCTYPE html><!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Gerador de Keys FlexCheats</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #1e1e2f;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+  h2 {
+    color: #00e0ff;
+    text-align: center;
+  }
+  button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background: #00e0ff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    color: #000;
+    transition: 0.3s;
+  }
+  button:hover {
+    background: #00c4d9;
+  }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 350px;
+  }
+  th, td {
+    border: 1px solid #00e0ff;
+    padding: 8px;
+    text-align: center;
+  }
+  th {
+    background: #00e0ff;
+    color: #000;
+  }
+  td {
+    background: #2a2a3d;
+  }
+  tbody tr:nth-child(even) td {
+    background: #33334d;
+  }
+</style>
+</head>
+<body>
+<h2>Gerador de Keys FlexCheats</h2>
+<button onclick="gerar()">Gerar</button>
+<table>
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Key</th>
+    </tr>
+  </thead>
+  <tbody id="resultado">
+  </tbody>
+</table>
+
+<script>
+function gerar() {
+  const tbody = document.getElementById('resultado');
+  tbody.innerHTML = ''; // Limpa resultados antigos
+  const totalKeys = 1200; // Alterar para quantas keys quiser
+  for (let i = 1; i <= totalKeys; i++) {
+    const tr = document.createElement('tr');
+    tr.innerHTML = `<td>${i}</td><td>FlexCheats${i}</td>`;
+    tbody.appendChild(tr);
+  }
+}
+</script>
+</body>
+</html>
